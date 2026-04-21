@@ -1,6 +1,5 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Hi+👋,+I'm+Shivi+Sharma;Data+Analyst+|+Turning+Data+into+Decisions;Welcome+to+my+GitHub+Profile!" alt="Typing SVG" />
-</h1>
+# Hi 👋, I'm Shivi Sharma
+### 🎯 Data Analyst | Turning Data into Decisions
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=shivisharma2003&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
