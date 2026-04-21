@@ -145,14 +145,6 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivisharma2003&theme=github-dark-blue&hide_border=true" />
 </p>
 
----
-
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shivisharma2003&theme=algolia&no-frame=true&no-bg=true&margin-w=4&row=1" />
-</p>
----
 
 ### 📊 Contribution Graph
 
